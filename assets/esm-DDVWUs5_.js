@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-D4-MDOhT.js","./dist-C93lqtQh.js"])))=>i.map(i=>d[i]);
+import{c as e}from"./index-C5Fv5pM0.js";import{n as t}from"./dist-C93lqtQh.js";var n=t(`Preferences`,{web:()=>e(()=>import(`./web-D4-MDOhT.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Preferences};
